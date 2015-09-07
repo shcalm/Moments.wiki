@@ -15,6 +15,9 @@ base uri:
 
         email must have
         password must have
+3./auth/username_login
+        username must have
+        password must have
 
 3./auth/token basic auth
 
